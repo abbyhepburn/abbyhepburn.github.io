@@ -54,11 +54,11 @@ export const projects = [
 ];
 export const experience = [
   {
-    date: 'August 2026–January 2027', company: 'BeachLens', role: 'Data Engineer Intern', type: 'Internship',
+    date: 'August 2026–November 2026', company: 'BeachLens', role: 'Data Engineer Intern', type: 'Internship',
     bullets: [
-      'Collected and structured data from various beaches and their local businesses to support features for the BeachLens app, which has more than 20,000 downloads.',
-      'Cleaned and processed raw datasets to ensure data integrity before storing records directly in Supabase.',
-      'Built an automated data pipeline using Python, Jina, and the Navigator API to extract website data, format it, and store it in Supabase.',
+      'Collected and structured data from various beaches and their local businesses to support features for the BeachLens app, which currently has over 20,000 downloads.',
+      'Created a script to calculate the geolocation, NOAA station, and layer ID of any beach using Python’s geocopy library, which allowed 30+ beaches from 3 different states to be onboarded faster.',
+      'Built automated data pipelines using Python, Jina, and the Navigator API to extract website data, format it, and store it directly in Supabase. Created a faster way to collect the public information of businesses local to certain beaches.',
     ],
   },
   {
